@@ -1,1 +1,7 @@
-Welcome to the EgypciansProject1 wiki!
+# Puzzle Bobble!
+
+[General Analysis](General Analysis) of Puzzle Bobble.
+
+[Design](Design)
+
+[Audio&Art](Audio&Art)
