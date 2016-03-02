@@ -11,6 +11,6 @@ The objective of the game is to clear all the bubbles from the arena without any
 
 [Design](Design)
 
-[UI](UI)
+[UI](User Interface)
 
 [Audio&Art](Audio&Art)
