@@ -1,6 +1,6 @@
 # Puzzle Bobble!
 
-this is the welcome page "prove"
+Puzzle Bobble is 
 
 [General Analysis](General Analysis) of Puzzle Bobble.
 
