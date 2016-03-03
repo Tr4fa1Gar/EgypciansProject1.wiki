@@ -18,7 +18,10 @@ Computer Characters
 
 Miscelanious
 ![Miscelanious](http://www.spriters-resource.com/resources/sheets/13/13900.png)
-![Miscelanious](http://www.spriters-resource.com/resources/sheets/13/13901.png)
+![Miscelanious](http://www.spriters-resource.com/resources/sheets/42/44453.png)
+
+### Level art
+
 
 ##  Audio
 
