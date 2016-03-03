@@ -10,7 +10,7 @@ Bubbles will fire automatically if the player remains idle. After clearing the a
 
 (PHOTO)
 
-_A work done by: Eric Abad (Cireks), Guillem Arman (GuillemArman), Pau Bordes(Paui8) & Guillem Domínguez(GuillemD):_
+
 
 [General Analysis](General Analysis) of Puzzle Bobble.
 
@@ -19,3 +19,5 @@ _A work done by: Eric Abad (Cireks), Guillem Arman (GuillemArman), Pau Bordes(Pa
 [UI](User Interface)
 
 [Audio&Art](Audio&Art)
+
+_A work done by: Eric Abad (Cireks), Guillem Arman (GuillemArman), Pau Bordes(Paui8) & Guillem Domínguez(GuillemD):_
