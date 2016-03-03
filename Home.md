@@ -1,6 +1,6 @@
 # Puzzle Bobble!
 
-Puzzle Bobble (パズルボブル Pazuru Boburu), also known as Bust-a-Move, is a 1994 arcade puzzle game (for 1 or 2 players) created byTaito Corporation. It is a simple game based on Taito's popular 1986 arcade game Bubble Bobble, featuring characters and themes from the original.
+Puzzle Bobble (パズルボブル Pazuru Boburu), also known as Bust-a-Move, is a 1994 arcade puzzle game (for 1 or 2 players) created by Taito Corporation. It is a simple game based on Taito's popular 1986 arcade game Bubble Bobble, featuring characters and themes from the original.
 
 The purpose of this game is to shoot colored bobbles into the playfield, so they form groups of three or more. You win if you manage to remove all the orbs. You lose if any bobble attaches below the white line.
 
