@@ -1,5 +1,4 @@
-##  Design
-
+## ART
 
 ### Mood Analysis
 
@@ -10,7 +9,16 @@ This are the sprites we are going to use for our Puzzle Bobble:
 Main Character
 ![Main Character](http://www.spriters-resource.com/resources/sheets/13/13894.png)
 
+Computer Characters
+![Computer Characters](http://www.spriters-resource.com/resources/sheets/13/13899.png)
+![computer characters](http://www.spriters-resource.com/resources/sheets/13/13895.png)
+![computer characters](http://www.spriters-resource.com/resources/sheets/13/13896.png)
+![computer characters](http://www.spriters-resource.com/resources/sheets/13/13897.png)
+![computer characters](http://www.spriters-resource.com/resources/sheets/13/13898.png)
 
+Miscelanious
+![Miscelanious](http://www.spriters-resource.com/resources/sheets/13/13900.png)
+![Miscelanious](http://www.spriters-resource.com/resources/sheets/13/13901.png)
 
 ##  Audio
 
