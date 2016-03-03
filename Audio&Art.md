@@ -1,5 +1,5 @@
 ## ART
-
+ 
 ### Mood Analysis
 
 ### Sprites
@@ -17,10 +17,19 @@ Computer Characters
 ![computer characters](http://www.spriters-resource.com/resources/sheets/13/13898.png)
 
 Miscelanious
+
 ![Miscelanious](http://www.spriters-resource.com/resources/sheets/13/13900.png)
 ![Miscelanious](http://www.spriters-resource.com/resources/sheets/42/44453.png)
 
 ### Level art
+Puzzle Bobble 2/ Bust-a-Move 2 is based on pixel art like all of the other arcade games but we have two game modes and each one have his own art on every level that changes depending on the zone of the map you are.
+
+Puzzle Mode: In this mode you start on a calm beach to give the feeling of a easy game, since you are on the first levels. However, when you start to move forward the level art starts to change into a more agressive ambients like a mountains, rocky places, 
+![Map Puzzle mode](http://vignette2.wikia.nocookie.net/bubblebobble/images/9/9e/Puzzle_Bobble_2_Map.png/revision/latest?cb=20150602020132)
+
+Player VS Computer:
+
+![Map vs  CPU](http://raine.1emulation.com/zzapraine/issue3/pbobble2_obj01.gif)
 
 
 ##  Audio
