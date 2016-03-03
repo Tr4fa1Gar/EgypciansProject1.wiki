@@ -1,4 +1,4 @@
-### ## Design
+###  Design
 
 
 
@@ -7,7 +7,7 @@
 
 
 
-### ## Audio
+###  Audio
 
 The game consists of 13 tracks and each song is related to a specific part of the game (Intro, High score, Ending, etc), and it has also some sound effects that will be analysed forward.
 
