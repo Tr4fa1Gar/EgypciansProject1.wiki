@@ -55,10 +55,13 @@ The game has 5 soundtracks that will be repeated after we finish the five first 
 
 1st level: "Monsta theme"
 (Photo)
+
 2nd level: "Packy's theme" (original puzzle bobble theme)
 (Photo)
+
 3rd level: "Woolen's theme"
 (Photo)
+
 4th and 5th levels: "Stage 4 & 5"
 (Photo)(Photo)
 
