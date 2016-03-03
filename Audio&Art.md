@@ -1,9 +1,14 @@
 ##  Design
 
 
+### Mood Analysis
 
+### Sprites
 
+This are the sprites we are going to use for our Puzzle Bobble:
 
+Main Character
+![Main Character](http://www.spriters-resource.com/resources/sheets/13/13894.png)
 
 
 
