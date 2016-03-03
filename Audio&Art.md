@@ -9,11 +9,21 @@
 
 ## Audio
 
+The game consists of 13 tracks and each song is related to a specific part of the game (Intro, High score, Ending, etc), and it has also some sound effects that will be analysed forward.
+
+### Home Screen
+
+The home screen will remind in silence until we introduce the first credit, is in this moment when he can hear the first sound that represents a// coin falling into a machine.//
+
+The next sound begins once we select what kind of game do we want to play, it's the soundrtrack "Braching Paths" that from now onwards will only appear on the scenes between the gameplay.
+
+Sounds: 
+
 13 tracks;
 
 Intro theme:
 
-Branching Paths:
+(1)Branching Paths:
 
 Final Stage:
 
