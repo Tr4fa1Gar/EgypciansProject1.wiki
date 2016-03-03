@@ -77,7 +77,7 @@ On the arcade mode we will be listening to the "Branching Paths" theme between t
 
 At the end of every level we will listen a small piece of song that indicates that the game is finished. If we lose we are going to hear the theme "Try again" (if we still have coins), and if not we will be on the high score screen with another soundtrack.
 
-#Analysis of the Music
+##Analysis of the Music
 
 **Intro theme**: (10 seconds song approx.) We can appreciate a fast rhythm mixed with a simple melody that encourage us to play the game. 
 
