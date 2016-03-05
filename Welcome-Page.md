@@ -12,7 +12,7 @@ Bubbles will fire automatically if the player remains idle. After clearing the a
 
 
 
-[General Analysis](General Analysis) of Puzzle Bobble.
+[General Analysis of Puzzle Bobble](General Analysis)
 
 [Design](Design)
 
