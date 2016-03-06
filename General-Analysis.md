@@ -96,7 +96,28 @@ The game forbids the initials 'SEX' on the high score table. If you try, it gets
 
 During the credits you can see one of the constellations form the image of a fish, that fish is a boss from the "Darius" series; also made by Taito.
 
-# Staff
+#Game's Company
+Corporate Name: Taito Corporation
+
+[Japanese name: Kabushiki-kaisha TAITO]
+
+Established: August 24,1953
+
+Capital: 1.5 billion yen
+
+Representative Director: Yukio Iizawa, President
+
+Kazuhiko Yamato, Executive Vice President
+
+Business Locations: 19 sales offices in major cities throughout Japan
+
+Number of Employees: 615 (as of March 31, 2015)
+
+Total Sales: 40 billion yen (for FY ended March 2015)
+
+[Website](http://www.taito.com/)
+
+## Developing team
 
 Game designer : Seiichi Nakakuki
 
@@ -205,4 +226,3 @@ Bandai WonderSwan   (July 1, 1999) "Puzzle Bobble [Model SWJ-SUN003]"
 Sony PSP   (December 22, 2004) "Puzzle Bobble Pocket [Model ULJM-05011 (TCPS-10102)]" 
 
 Sony PSP   (May 2, 2005) "Puzzle Bobble Pocket [Model UCKS-45016]" 
-
