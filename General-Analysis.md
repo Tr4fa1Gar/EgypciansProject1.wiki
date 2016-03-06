@@ -20,3 +20,27 @@ Bubble shooter where there is no wall falling so the map size is always the same
 Squirrel bubble which is the same as first version of the original but with squirrels as starring characters and a forest environment behind.
  
 ![](https://i.gyazo.com/ebc48be4dc80d2598fd14b29ed121638.png)
+
+
+#Hardware
+This was the one used for the first version of the game: Tayto B system
+![](https://i.gyazo.com/406b22dc86e9d6000cb2dce8db03d407.png)
+
+
+Our version was released for two arcades: Taito F3 System and Neo Geo
+
+## Taito F3 System
+The arcade was released by Taito Corporation in 1992.
+### Specs:
+Microprocessor: MC68EC020
+Microprocessor Sound : MC68000
+Sound chip : ES5505 and ES5510 (DSP )
+Video Resolution: 320x224
+Composition of the Board : Plate and cartridge F3
+Hardware features : 4 levels of displacement, 2 Banks of sprites, alpha blending
+
+## Neo Geo
+
+ Neo Geo is a arcade system of fourth-generation home video game console released on April 26, 1990, by Japanese game company SNK Corporation. It was the first system in SNK's Neo Geo family. The Neo Geo was marketed as 24-bit; its CPU is technically a parallel processing 16/32-bit 68000-based system with an 8/16-bit Z80 coprocessor, while its GPU chipset has a 24-bit graphics data bus.
+
+![](https://i.gyazo.com/d8567e80a33151cd1853f9c35d564f0e.png)
