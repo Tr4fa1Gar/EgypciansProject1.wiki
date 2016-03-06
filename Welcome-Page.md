@@ -21,4 +21,5 @@
 [Audio&Art](Audio&Art)
 
 _A work done by:
+
  Eric Abad (Cireks) responsible of QA, Guillem Arman (GuillemArman) responsible of art, Pau Bordes(Paui8) responsible of Management & Guillem Domínguez(GuillemD) responsible of code_
