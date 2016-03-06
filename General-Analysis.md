@@ -149,11 +149,17 @@ Supervisers : Masaki Yagi, T. Saito, G Rox, H. Kato, K. Tajima
 
 1.	Puzzle Bobble (a.k.a. Bust-a-Move) – 1994
 
+Changes to the next version: They addded new characters and a new game mode vs the CPU. They also added new special balls.
+
 2.	Puzzle Bobble 2 (a.k.a. Bust-a-Move 2 in Europe, Bust-a-Move Again in North America) – 1995
 
 3.	Puzzle Bobble 2X (with holiday-themed attract mode animations and a special mode with new levels) – 1995
 
+Changes to the next version: More playable characters, new game mode between players, new special balls.
+
 4.	Puzzle Bobble 3 (a.k.a. Bust-a-Move 3 in Europe, Bust-a-Move '99 in North America) – 1996
+
+Changes to the next version: New User interface.
 
 5.	Puzzle Bobble 4 (a.k.a. Bust-a-Move 4) – 1997
 
