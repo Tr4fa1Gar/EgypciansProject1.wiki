@@ -25,7 +25,6 @@ The main character starts his trip at the beginning of the game so every time we
 
 When the player wins or loses the round all the bubbles start blowing out, and then the words WON and LOST appear on the screen.
 
-![](https://i.gyazo.com/b1759906751e0337e16cc7c05b76de41.png)
 
 After this interface we go to the Continue interface.
 
