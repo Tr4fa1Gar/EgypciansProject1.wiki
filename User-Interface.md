@@ -5,6 +5,10 @@
 
 ### Level Complete
 
+When someone cross the white line with the balls, all the bubbles pop out and it appears the words WIN and LOSE in the side of the player. Then it goes to the moving screen.
+
+(PHOTO)
+
 ### Continue
 
 On this screen we will see a timer that goes from 10 to 0. On the one hand, if we have more credits we can keep playing pressing the "enter" key. 
