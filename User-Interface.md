@@ -1,11 +1,27 @@
+Why puzzle bobble was a successful game?
+
+Puzzle bobble had a good success because it was very innovative compared to the games that were published and because the game was very intuitive and colorful. 
+
+The game is addictive because the tries are short and fast and you don't have to spend a lot of time in a single game.
 
 ### Menu
 
+The game starts with a black screen and the Taito logo. After this we see the main character walking and some CPU games until we introduce the first credit with the space bar. You can only play the 2 player mode if you introduce at least 2 credits. The menu is very simple, it only appears the tittle and a sentence that asks you for playing alone or with someone.
+The next interface of the menu asks the user what mode he wants to play, the puzzle or vs the cpu and then asks for the difficulty.
+
+(PHOTO logo taito) (PHOTO 1er menu) (PHOTO 2nd menu)
+
 ### Map
+
+The main character starts his trip at the beginning of the game so every time we defeat an enemy we can see how the little dragon moves to the next level. This interface takes a few seconds every time.
+
+(PHOTO)
 
 ### Level Complete
 
-When someone cross the white line with the balls, all the bubbles pop out and it appears the words WIN and LOSE in the side of the player. Then it goes to the moving screen.
+When the player wins or loses the round all the bubbles start blowing out, and then the words WON and LOST appear on the screen.
+
+After this interface we go to the Continue interface.
 
 (PHOTO)
 
@@ -18,7 +34,6 @@ On the other hand, if when we lose we don't have any credits we will go to the h
 Then we will go again to the main menu.
 
 (PHOTO)
-
 
 ### High Score
 
