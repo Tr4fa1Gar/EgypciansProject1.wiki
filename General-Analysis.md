@@ -123,3 +123,56 @@ Designers : Hiroyasu Nagai (Super Star Nagai), T. Yoshiba, M. Osaka, Nobuaki Kur
 Supervisers : Masaki Yagi, T. Saito, G Rox, H. Kato, K. Tajima
 
 
+ # Versions 
+
+1.      Puzzle Bobble (a.k.a. Bust-a-Move) – 1994
+
+2.	Puzzle Bobble 2 (a.k.a. Bust-a-Move 2 in Europe, Bust-a-Move Again in North America) – 1995
+
+3.	Puzzle Bobble 2X (with holiday-themed attract mode animations and a special mode with new levels) – 1995
+
+4.	Puzzle Bobble 3 (a.k.a. Bust-a-Move 3 in Europe, Bust-a-Move '99 in North America) – 1996
+
+5.	Puzzle Bobble 4 (a.k.a. Bust-a-Move 4) – 1997
+
+6.	Puzzle Bobble Mini (on Neo Geo Pocket Color) – 1999
+
+7.	Super Puzzle Bobble (a.k.a. Super Bust-a-Move) – 1999
+
+8.	Azumanga Puzzle Daioh (Spin-off based on the characters of Azumanga Daioh, Arcade) - 2001
+
+9.	Super Puzzle Bobble 2 (a.k.a. Super Bust-a-Move 2) – 2002
+
+10.	Super Puzzle Bobble All-Stars (a.k.a. Super Bust-a-Move All Stars in Europe, Bust-a-Move 3000 in North America) – 2003
+
+11.	Puzzle Bobble Mobile (on various mobile devices) – 2003
+
+12.	Puzzle Bobble VS (on Nokia N-Gage) – 2003
+
+13.	Puzzle Bobble Pocket (on PlayStation Portable) – 2004
+
+14.	Ultra Bust-a-Move (on Xbox) – 2004 in US, 2005 in Japan
+
+15.	Puzzle Bobble DS – 2005
+
+16.	Hippatte!! Puzzle Bobble (a.k.a. Bust-a-Move DS) – 2006
+
+17.	Ultra Puzzle Bobble Pocket (a.k.a. Bust-a-Move Deluxe in US, Bust-a-Move Ghost in Europe) – (on PlayStation Portable) – 2006
+
+18.	Bust-A-Move Bash! (on Wii) – 2007
+
+19.	Bust-a-Move Online – 2007
+
+20.	Bust-a-Move Mobile! (on Mobile Phones) – 2008
+
+21.	Space Puzzle Bobble[2] (aka Space Bust-a-Move in North America, Puzzle Bobble Galaxy in Europe) (Nintendo DS) - 2008
+
+22.	Puzzle Bobble Plus! (a.k.a. Bust-A-Move Plus!) (on WiiWare) - 2009
+
+23.	Puzzle Bobble Live (Xbox Live Arcade) – 2009
+
+24.	Puzzle Bobble (a.k.a. Bust-A-Move) (iOS) - 2009
+
+
+
+
