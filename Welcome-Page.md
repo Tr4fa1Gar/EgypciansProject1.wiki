@@ -6,9 +6,9 @@
 
 <p align="justify">Bubbles will fire automatically if the player remains idle. After clearing the arena, the next round begins with a new pattern of bubbles to clear.
 
-![](http://s.emuparadise.org/MAME/snap/pbobbl2n.png)
+<p align="center">![](http://s.emuparadise.org/MAME/snap/pbobbl2n.png)
 
-(PHOTO)
+
 
 
 
