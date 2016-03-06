@@ -7,14 +7,38 @@ So they have to go on an adventure to the Cave of Monsters to rescue their girlf
 ---
 
 ## Level analysis:
+In this version, there is added another feature in the adventure mode. When the player selects this mode, it appears as Bub and there are branches/options for the player to choose. Each one of the options is named with a letter, and after each stage you are offered two more letters.
+Every stage consists of  five rounds.
+So every time you start playing the adventure mode, can be somewhat different, to the players choice.
+As there are lots of levels, we will be analyzing one random branch, because the difficulty and the mechanics involved are similar. Specifically, we will focus on the most right branch we could take:
+B-E-I-N-T-Z.
+
+In the first round, the bubbles are grouped, making it easy for the player to solve this level. The arena is wider than normal because in this round the only mechanic required is shooting directly to the groups. Above some groups of four bubbles there is a horizontal line of bubbles of the same color, which allows the player to end the level faster if you can reach this line with the bubble of the color needed. If you pop this large group, you can see how all the bubbles attached to this group fall down, giving extra points.
+The second round increases a little bit the complexity of the level, making the player think and realize that is needed to shoot the bubbles to the lateral walls, making them bounce. The shots are not difficult but acts like a practice for the next levels. There is also another element that gives difficulty to the level. It appears for the first time another type of bubble: the transparent bubble. This cannot be popped, the player can only get rid of them popping the bubbles that sustain them. However, the bubbles are also grouped here, but they appear in some groups of two bubbles.
+In the third round appear some new features. The first bubble you can shoot is a sparkling bubble.
+The colour of this bubble is blue so it may confuse the player but this bubble is special. It pops all the bubbles of the color of the bubble it first collides with. So the player needs to see which one is the best option. At first sight, this level seems more difficult because of the quantity of bubbles. But once you shoot the sparkling bubble the level gets much easier, because there are large groups of bubbles.
+The fourth round adds another level of difficulty. For the first time, the bubbles appear mixed (just the top layer has the same color). There are still some groups but the player needs to think where to shoot the bubbles of unmatching color. Once you pop some layers, there is the possibility of ending the level faster because of the top layer being the same color. In this level there is also an increased rate of the arena going down one layer. So the player needs to shoot faster and think faster.
+The last round of this first stage mixes everything that appeared previously. The arena moves faster, there are transparent bubbles, the groups are mixed and of only two bubbles maximum.
+So the level of difficulty of the first stage increments proportionally.
+
+The second stage starts easier than how it ended the first one. The round 6 is like the first round with a sparkling bubble, making it easy, and round 7 is like the third. But then there is a milestone: in the 8th round there is a substancial increment of the difficulty.
+The arena moves down faster, the disposal of the bubbles makes this level quite difficult because they are placed in columns, giving barely no space between them and the colors are really mixed.
+So if the bubbles that you are given don't match the ones that you need, you can have a hard time.
+However, the 9th round decreases a lot the difficulty. It makes it a transit level in which you don't need much skill to complete it. You only need to decide correctly where to shoot the first sparkling bubble, because you can pop the bubbles that sustain the majority of the level.
+The last round of this stage can feel familiar to the first round of the game. The physical layout is similar but in this case, the bubbles are a lot more mixed and you can't end the level that fast.
+In the next stage the difficulty remains the same, the physical layouts of the levels are similar to other levels before, only having less time and more bubbles. There isn't a different mechanic involved to clear those levels.
+And from this levels and on there is nothing different. The player is required to think faster, to anticipate the movements and shots. The only thing that is different is the layout and design of the levels.
+
+In the last level there is a special feature. There are some ghost trapped in a ring of bubbles of the same color. To clear this level the player only needs to avoid a line of transparent bubbles to hit the ring and free the ghosts.
 
 ---
 
-## Gamplay:
+## Gameplay:
 
 ---
 
 ### Controls:
+
 The controls for this game are relatively easy and intuitive because there is only the keyboard involved.
 
 * UP/DOWN/LEFT/RIGHT: The arrow keys are used in the menu to choose between game modes, to select the path you want to go in the Puzzle Mode (Adventure Solo Mode), and to move the engine to aim in game.
@@ -28,6 +52,7 @@ The controls for this game are relatively easy and intuitive because there is on
 * P: this key pauses the game in the Puzzle Mode until it is pressed again.
 
 * M: this key mutes the music and the sound effects until it is pressed again.
+
 ---
 
 [User Interface](User Interface)
