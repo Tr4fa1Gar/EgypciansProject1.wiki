@@ -7,16 +7,16 @@ Our game is an action puzzle that consists in manipulating pieces in a real-time
 #Similar games
 Frozen bubble which is a clone of the first version.
 
-![](https://gyazo.com/8a2af6cc603ed1f4f12278eaba87ba12)
+![](https://i.gyazo.com/8a2af6cc603ed1f4f12278eaba87ba12.png)
 
 Snood that uses the same gameplay mechanics but with funny faces instead of bubbles.
 
-![](https://gyazo.com/f1e01732e8ea590aad60cb059758f4c2)
+![](https://i.gyazo.com/f1e01732e8ea590aad60cb059758f4c2.png)
  
 Bubble shooter where there is no wall falling so the map size is always the same but more bubbles are appearing overtime.
 
-![](https://gyazo.com/53dec53a0156e606301cc3dc63e4500a)
+![](https://i.gyazo.com/53dec53a0156e606301cc3dc63e4500a.png)
  
 Squirrel bubble which is the same as first version of the original but with squirrels as starring characters and a forest environment behind.
  
-![](https://gyazo.com/ebc48be4dc80d2598fd14b29ed121638)
+![](https://i.gyazo.com/ebc48be4dc80d2598fd14b29ed121638.png)
