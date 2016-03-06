@@ -20,4 +20,4 @@
 
 [Audio&Art](Audio&Art)
 
-_A work done by: Eric Abad (Cireks), Guillem Arman (GuillemArman), Pau Bordes(Paui8) & Guillem Domínguez(GuillemD)_
+_A work done by: Eric Abad (Cireks), Guillem Arman (GuillemArman) responsible of art, Pau Bordes(Paui8) & Guillem Domínguez(GuillemD)_
