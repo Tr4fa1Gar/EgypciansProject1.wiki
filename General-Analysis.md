@@ -157,9 +157,13 @@ Changes to the next version: They addded new characters and a new game mode vs t
 
 Changes to the next version: More playable characters, new game mode between players, new special balls.
 
+![upgrades](http://gamesdbase.com/Media/SYSTEM/Arcade/Select/big/Puzzle_Bobble_3_-_1996_-_Taito.jpg)
+
 4.	Puzzle Bobble 3 (a.k.a. Bust-a-Move 3 in Europe, Bust-a-Move '99 in North America) – 1996
 
-Changes to the next version: New User interface.
+Changes to the next version: New User interface and characters.
+
+![](http://s.emuparadise.org/MAME/select/pbobble4.png)
 
 5.	Puzzle Bobble 4 (a.k.a. Bust-a-Move 4) – 1997
 
