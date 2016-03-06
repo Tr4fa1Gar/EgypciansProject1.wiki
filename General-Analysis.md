@@ -122,10 +122,11 @@ Designers : Hiroyasu Nagai (Super Star Nagai), T. Yoshiba, M. Osaka, Nobuaki Kur
 
 Supervisers : Masaki Yagi, T. Saito, G Rox, H. Kato, K. Tajima
 
+# Release dates
 
- # Versions 
+##  Versions 
 
-1.      Puzzle Bobble (a.k.a. Bust-a-Move) – 1994
+1.	Puzzle Bobble (a.k.a. Bust-a-Move) – 1994
 
 2.	Puzzle Bobble 2 (a.k.a. Bust-a-Move 2 in Europe, Bust-a-Move Again in North America) – 1995
 
@@ -173,6 +174,35 @@ Supervisers : Masaki Yagi, T. Saito, G Rox, H. Kato, K. Tajima
 
 24.	Puzzle Bobble (a.k.a. Bust-A-Move) (iOS) - 2009
 
+## Porting to Consoles 
 
+Nintendo Super Famicom   (January 13, 1995) "Puzzle Bobble [Model SHVC-AYKJ]" : Re-released as Nintendo Power edition (December 1, 1997) 
 
+Nintendo Super Famicom   (March 1995) "Bust-A-Move [Model SNS-AYKE]" 
+
+Nintendo Super Famicom   (June 29, 1995) "Puzzle Bobble: Bust-A-Move [Model SNSP-AYKP]" 
+
+SNK Neo-Geo CD   (1995) "Bust-A-Move [Model NGCD-083E]" 
+
+SNK Neo-Geo CD   (April 27, 1995) "Puzzle Bobble [Model NGCD-083]" 
+
+Panasonic 3DO   (1995) "Bust-A-Move [Model FZ-SM0252]" 
+
+Panasonic 3DO   (November 22, 1995) "Puzzle Bobble [Model FZ-SJ0252]" 
+
+Sega Game Gear   (1995) "Bust-A-Move" 
+
+Sega Game Gear   (August 2, 1996) "Puzzle Bobble [Model T-11047]" 
+
+SNK Neo-Geo Pocket   (1999) Puzzle Bobble Mini [Model NEOP0020]" 
+
+SNK Neo-Geo Pocket   (March 26, 1999) "Puzzle Bobble Mini [Model NEOP00200]" 
+
+SNK Neo-Geo Pocket   (April 30, 1999) "Bust a Move Pocket [Model NEOP00201]" 
+
+Bandai WonderSwan   (July 1, 1999) "Puzzle Bobble [Model SWJ-SUN003]" 
+
+Sony PSP   (December 22, 2004) "Puzzle Bobble Pocket [Model ULJM-05011 (TCPS-10102)]" 
+
+Sony PSP   (May 2, 2005) "Puzzle Bobble Pocket [Model UCKS-45016]" 
 
