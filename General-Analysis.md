@@ -24,6 +24,7 @@ Squirrel bubble which is the same as first version of the original but with squi
 
 #Hardware
 This was the one used for the first version of the game: Tayto B system
+
 ![](https://i.gyazo.com/406b22dc86e9d6000cb2dce8db03d407.png)
 
 
@@ -44,3 +45,39 @@ Hardware features : 4 levels of displacement, 2 Banks of sprites, alpha blending
  Neo Geo is a arcade system of fourth-generation home video game console released on April 26, 1990, by Japanese game company SNK Corporation. It was the first system in SNK's Neo Geo family. The Neo Geo was marketed as 24-bit; its CPU is technically a parallel processing 16/32-bit 68000-based system with an 8/16-bit Z80 coprocessor, while its GPU chipset has a 24-bit graphics data bus.
 
 ![](https://i.gyazo.com/d8567e80a33151cd1853f9c35d564f0e.png)
+
+
+### Specs:
+**CPU** 
+central or main Processor: Motorola 68000 (12 MHz) July 6
+Coprocessor: Zilog Z80 (4MHz) July 6
+**Sound** 
+The overall system uses the Yamaha YM2610 sound chip that can generate 4 different sounds: ADPCM digital audio, FM synthesis, PSG sounds and noise
+**Screen Resolution**: 320x224 in NTSC mode and 320x256 in PAL6 mode
+
+Also the game was port to Sega Saturn, Play Station, Game Boy, Nintendo 64, PlayStation NetworkPS3 y PSP.
+
+# Lore
+
+
+ It is based on Taito's popular 1986 arcade game Bubble Bobble, featuring characters and themes from that game.
+
+As well as typically cute Japanese animation (Bub and Bob from "Bubble Bobble" operate the cannon) and music, the game's mechanics and level design were beautifully balanced, and the game was terrifically successful at the arcades, spawning several sequels (see Series section for more information). It is unusual in being popular with women and girls.
+
+If you look closely at the bubbles, you'll notice that the enemies from "Bubble Bobble" are trapped inside; a different enemy for each different colored bubble. The following chart shows which enemies are trapped in which color bubble :
+
+Legend : Color of Bubble => "Bubble Bobble" Enemy Inside
+Blue => Zen-Chan
+Yellow => Pulpul
+Red => Invader
+Green => Drunk
+Purple => Monsta
+Orange => Banebou
+Black => Hidegonsu
+White => Mighta
+
+The game forbids the initials 'SEX' on the high score table. If you try, it gets changed to 'AAA'.
+
+During the credits you can see one of the constellations form the image of a fish, that fish is a boss from the "Darius" series; also made by Taito.
+
+
