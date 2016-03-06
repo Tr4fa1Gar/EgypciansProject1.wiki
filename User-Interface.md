@@ -1,12 +1,11 @@
 
+### Menu
 
-## Menu
+### Map
 
-## Map
+### Level Complete
 
-## Level Complete
+### Continue
 
-## Continue
-
-## High Score
+### High Score
 
