@@ -96,4 +96,30 @@ The game forbids the initials 'SEX' on the high score table. If you try, it gets
 
 During the credits you can see one of the constellations form the image of a fish, that fish is a boss from the "Darius" series; also made by Taito.
 
+# Staff
+
+Game designer : Seiichi Nakakuki
+
+Programmer & Game designer : Tkhc.02
+
+Programmer & System designer : Tmr
+
+Programmer & Play designer : Nob
+
+Character & Game designer : Kazuhiro Kinoshita
+
+Character designers : Komai Ryota, Miwa Kamiya
+
+Music composed by : Kazuko Umino, Yasuko Yamada
+
+Sound effects : Hideki Takahagi
+
+Sound soft : Naoto Yagishita
+
+Sound producer : Hiroshige Tonomura
+
+Designers : Hiroyasu Nagai (Super Star Nagai), T. Yoshiba, M. Osaka, Nobuaki Kuroki, Y. Onogi
+
+Supervisers : Masaki Yagi, T. Saito, G Rox, H. Kato, K. Tajima
+
 
