@@ -61,16 +61,17 @@ Before every level, when our main character meets a new enemy, the "New Enemy" s
 <p align="justify">The game has 5 soundtracks that will be repeated after we finish the five first rounds. The list with the soundtracks is the following: 
 
 1st level: "Monsta theme"
+
 ![](https://i.gyazo.com/056765bbaba6eb9b0ef05997670f3845.png)
 
 2nd level: "Packy's theme" (original puzzle bobble theme)
-(Photo)
+
 
 3rd level: "Woolen's theme"
-(Photo)
+
 
 4th and 5th levels: "Stage 4 & 5"
-(Photo)(Photo)
+
 
 <p align="justify">When we reach round 10, we will not listen the "Enemy theme" anymore, instead of this we will listen a creepy song due to we are meeting the final boss. 
 
