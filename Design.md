@@ -39,7 +39,7 @@ However, the 9th round decreases a lot the difficulty. It makes it a transit lev
 <p align="justify">The game tests the player skill on how to avoid bubbles with rebounds and also how to react under the pressure of having few space to shot and less time.
 <p align="justify">The player also needs a good sense of anticipation, looking the next bubble and fire wherever is convenient.
 
-**Puzzle Mode (Solo Adventure Mode): **
+**Puzzle Mode (Solo Adventure Mode):**
 <p align="justify">The action happens in a rectangular arena which can vary in every level, having a pattern of colored bubbles that represent the enemies in the game. At the bottom of the screen, the player (Bub) can control a device called “pointer” that aims and shots bubbles. The color of the bubbles that the player can shoot is randomly generated, chosen from the colors that still remain in the arena.
 <p align="justify">As the player shoots the bubble, it travels in a straight line, bouncing off the side walls if it collides with them, and stopping when they collide with another bubble or the roof of the arena.
 <p align="justify">If the bubble touches another identically colored bubble, forming a group of three or more bubbles, those bubbles pop and the ones attached to them are removed from the arena giving you points. After some shots, the ceiling of the arena drops slightly (the amount of a bubble) making all the bubbles below also going down a bit. The closer the bubbles get to the bottom of the screen, the faster the music goes and the less time the player has before the ceiling starts dropping. If one bubble surpasses the line at the bottom, the player instantly loses and the game is over.
