@@ -2,6 +2,8 @@ UI
 
 Menu
 
+Map
+
 Level Complete
 
 Continue
