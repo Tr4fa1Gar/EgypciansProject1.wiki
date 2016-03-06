@@ -21,7 +21,7 @@ Computer Characters
 Miscelanious
 
 ![Miscelanious](http://www.spriters-resource.com/resources/sheets/13/13900.png)
-![Miscelanious](http://www.spriters-resource.com/resources/sheets/42/44453.png)
+<p align="center">![Miscelanious](http://www.spriters-resource.com/resources/sheets/42/44453.png)
 
 ### Level art
 <p align="justify">Puzzle Bobble 2/ Bust-a-Move 2 is based on pixel art like all of the other arcade games but we have two game modes and each one have his own art on every level that changes depending on the zone of the map you are.
@@ -34,8 +34,11 @@ Miscelanious
 <p align="center">![Map vs  CPU](http://raine.1emulation.com/zzapraine/issue3/pbobble2_obj01.gif)
 <p align="center">Backgrounds 
 <p align="center">![](http://bbh.marpirc.net/bamagain/bama03.png)
+
 <p align="center">[](http://bbh.marpirc.net/bamagain/bama05.png)
+
 <p align="center">[](http://bbh.marpirc.net/bamagain/bama06.png)
+
 ##  Audio
 
 <p align="justify">The game consists of 13 tracks and each song is related to a specific part of the game (Intro, High score, Ending, etc), and it has also some sound effects that will be analysed forward.
