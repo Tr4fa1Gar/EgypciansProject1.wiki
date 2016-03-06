@@ -2,6 +2,8 @@
  
 ### Mood Analysis
 
+The game starts giving you the feeling you're going to have an easy travel through the game. 
+
 ### Sprites
 
 This are the sprites we are going to use for our Puzzle Bobble:
