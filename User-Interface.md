@@ -17,3 +17,8 @@ Then we will go again to the main menu.
 
 
 ### High Score
+
+If at the end of the game our score is bigger than 0 we we will go to the high score screen where the game will ask us for our name. After we will introduce our name we will see the ranking and we will go to the main menu again.
+
+
+(PHOTO)
