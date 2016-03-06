@@ -2,7 +2,7 @@
  
 ### Mood Analysis
 
-The game starts giving you the feeling you're going to have an easy travel through the game. 
+The game starts giving you the feeling you're going to have an easy travel through the game. However, when you begin to delve into the game the preassure grows every second you spend throwing balls and trying to clean all the levels.
 
 ### Sprites
 
