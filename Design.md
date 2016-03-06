@@ -35,6 +35,32 @@ In the last level there is a special feature. There are some ghost trapped in a 
 
 ## Gameplay:
 
+The mechanics involved in Puzzle Bubble are really intuitive. When the player knows the controls the only thing he needs to do is foresee the collisions between bubbles and also with the side walls.
+The game tests the player skill on how to avoid bubbles with rebounds and also how to react under the pressure of having few space to shot and less time.
+The player also needs a good sense of anticipation, looking the next bubble and fire wherever is convenient.
+
+**Puzzle Mode (Solo Adventure Mode): **
+The action happens in a rectangular arena which can vary in every level, having a pattern of colored bubbles that represent the enemies in the game. At the bottom of the screen, the player (Bub) can control a device called “pointer” that aims and shots bubbles. The color of the bubbles that the player can shoot is randomly generated, chosen from the colors that still remain in the arena.
+As the player shoots the bubble, it travels in a straight line, bouncing off the side walls if it collides with them, and stopping when they collide with another bubble or the roof of the arena.
+If the bubble touches another identically colored bubble, forming a group of three or more bubbles, those bubbles pop and the ones attached to them are removed from the arena giving you points. After some shots, the ceiling of the arena drops slightly (the amount of a bubble) making all the bubbles below also going down a bit. The closer the bubbles get to the bottom of the screen, the faster the music goes and the less time the player has before the ceiling starts dropping. If one bubble surpasses the line at the bottom, the player instantly loses and the game is over.
+If the player doesn't shoot in a while, the bubble is automatically fired.
+
+**PvP and PvC mode (Player versus Player/ Player versus Computer):**
+In this game mode, there are no rounds. Both players enter in an identical arena, with the same pattern of bubbles. When one of the two players removes a group of four or more bubbles, some of those are transferred to the other player's arena.
+Another feature in this game mode is that boht arenas are visible in the same screen, so you can see how is your opponent doing.
+
+**Scoring system:**
+Whenever a player pops a bubble, 10 points are awarded for each bubble popped. If when the player clears a group some bubbles drop, each of those bubbles are worth more and exponentially:
+one dropped: 20 points, two dropped: 40 points, three dropped: 80 points... up to seventeen or more bubbles which scores  1.310.720 points. There is also a bonus related to the time needed to complete each level: 50.000 points are awarded if a round is cleared within 5 seconds. This bonus starts dropping, reaching zero after one minute.
+
+
+**Enemies:** (this image is taken from wikipedia)
+
+![Puzzle Bobble enemies](http://imgur.com/Bh5TQYT)
+
+The enemies in Puzzle Bobble are the ones that appear in Taito's other game, Bubble Bobble.
+They are trapped inside each bubble, having different colors.
+
 ---
 
 ### Controls:
