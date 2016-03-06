@@ -9,7 +9,7 @@ The game is addictive because the tries are short and fast and you don't have to
 The game starts with a black screen and the Taito logo. After this we see the main character walking and some CPU games until we introduce the first credit with the space bar. You can only play the 2 player mode if you introduce at least 2 credits. The menu is very simple, it only appears the tittle and a sentence that asks you for playing alone or with someone.
 The next interface of the menu asks the user what mode he wants to play, the puzzle or vs the cpu and then asks for the difficulty.
 
-(PHOTO logo taito) (PHOTO 1er menu) (PHOTO 2nd menu)
+![](https://i.gyazo.com/439e25ad72766712b841a9a552e907b7.png) ![](https://i.gyazo.com/a430be70f0b84a233ec8f31638f5990d.png) ![](https://i.gyazo.com/0b0a95a212288d34bdb148f33146c538.png)
 
 ### Map
 
@@ -23,7 +23,7 @@ When the player wins or loses the round all the bubbles start blowing out, and t
 
 After this interface we go to the Continue interface.
 
-(PHOTO)
+![](https://i.gyazo.com/01faabbdb6c872416efbc10edb7475a4.png)
 
 ### Continue
 
@@ -33,7 +33,7 @@ On the other hand, if when we lose we don't have any credits we will go to the h
 
 Then we will go again to the main menu.
 
-(PHOTO)
+![](https://i.gyazo.com/6bb96129cc28a6815be2a848289f017f.png)
 
 ### High Score
 
