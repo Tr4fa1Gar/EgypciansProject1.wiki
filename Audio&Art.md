@@ -32,8 +32,10 @@ Miscelanious
 <p align="center">![Map Puzzle mode](http://vignette2.wikia.nocookie.net/bubblebobble/images/9/9e/Puzzle_Bobble_2_Map.png/revision/latest?cb=20150602020132)
 <p align="center">VS CPU Mode
 <p align="center">![Map vs  CPU](http://raine.1emulation.com/zzapraine/issue3/pbobble2_obj01.gif)
-
-
+<p align="center">Backgrounds 
+<p align="center">![](http://bbh.marpirc.net/bamagain/bama03.png)
+<p align="center">[](http://bbh.marpirc.net/bamagain/bama05.png)
+<p align="center">[](http://bbh.marpirc.net/bamagain/bama06.png)
 ##  Audio
 
 <p align="justify">The game consists of 13 tracks and each song is related to a specific part of the game (Intro, High score, Ending, etc), and it has also some sound effects that will be analysed forward.
