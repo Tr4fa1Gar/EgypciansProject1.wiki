@@ -35,7 +35,8 @@ However, the 9th round decreases a lot the difficulty. It makes it a transit lev
 
 ## Gameplay:
 
-<p align="justify">The mechanics involved in Puzzle Bubble are really intuitive. When the player knows the controls the only thing he needs to do is foresee the collisions between bubbles and also with the side walls.
+<p align="justify">The mechanics involved in Puzzle Bubble are really intuitive. When the player knows the controls the only thing he needs to do is foresee the collisions between bubbles and also with the side walls. The angle of the rebounds depend on the initial angle. The more acute the initial angle is, the more acute the rebound angle is. So depending on where the player aims, the collisions will be different.
+The player also needs to take care of the bubbles bonding, to know in which cases a bubble will go through a hole or not.
 <p align="justify">The game tests the player skill on how to avoid bubbles with rebounds and also how to react under the pressure of having few space to shot and less time.
 <p align="justify">The player also needs a good sense of anticipation, looking the next bubble and fire wherever is convenient.
 
@@ -44,6 +45,7 @@ However, the 9th round decreases a lot the difficulty. It makes it a transit lev
 <p align="justify">As the player shoots the bubble, it travels in a straight line, bouncing off the side walls if it collides with them, and stopping when they collide with another bubble or the roof of the arena.
 <p align="justify">If the bubble touches another identically colored bubble, forming a group of three or more bubbles, those bubbles pop and the ones attached to them are removed from the arena giving you points. After some shots, the ceiling of the arena drops slightly (the amount of a bubble) making all the bubbles below also going down a bit. The closer the bubbles get to the bottom of the screen, the faster the music goes and the less time the player has before the ceiling starts dropping. If one bubble surpasses the line at the bottom, the player instantly loses and the game is over.
 If the player doesn't shoot in a while, the bubble is automatically fired.
+After a player fails to complete a level, if there are coins remaining, appears a dotted line from the pointer, helping the player know the trajectory of the ball. If the player completes the level, this help disappears.
 
 **PvP and PvC mode (Player versus Player/ Player versus Computer):**
 <p align="justify">In this game mode, there are no rounds. Both players enter in an identical arena, with the same pattern of bubbles. When one of the two players removes a group of four or more bubbles, some of those are transferred to the other player's arena.
