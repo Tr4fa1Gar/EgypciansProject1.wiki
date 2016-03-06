@@ -35,7 +35,7 @@ The arcade was released by Taito Corporation in 1992.
 ### Specs:
 Microprocessor: MC68EC020
 Microprocessor Sound : MC68000
-Sound chip : ES5505 and ES5510 (DSP )
+Sound chip : ES5505 and ES5510 (DSP)
 Video Resolution: 320x224
 Composition of the Board : Plate and cartridge F3
 Hardware features : 4 levels of displacement, 2 Banks of sprites, alpha blending
@@ -49,10 +49,15 @@ Hardware features : 4 levels of displacement, 2 Banks of sprites, alpha blending
 
 ### Specs:
 **CPU** 
+
 central or main Processor: Motorola 68000 (12 MHz) July 6
+
 Coprocessor: Zilog Z80 (4MHz) July 6
+
 **Sound** 
+
 The overall system uses the Yamaha YM2610 sound chip that can generate 4 different sounds: ADPCM digital audio, FM synthesis, PSG sounds and noise
+
 **Screen Resolution**: 320x224 in NTSC mode and 320x256 in PAL6 mode
 
 Also the game was port to Sega Saturn, Play Station, Game Boy, Nintendo 64, PlayStation NetworkPS3 y PSP.
@@ -62,18 +67,29 @@ Also the game was port to Sega Saturn, Play Station, Game Boy, Nintendo 64, Play
 
  It is based on Taito's popular 1986 arcade game Bubble Bobble, featuring characters and themes from that game.
 
+
 As well as typically cute Japanese animation (Bub and Bob from "Bubble Bobble" operate the cannon) and music, the game's mechanics and level design were beautifully balanced, and the game was terrifically successful at the arcades, spawning several sequels (see Series section for more information). It is unusual in being popular with women and girls.
+
 
 If you look closely at the bubbles, you'll notice that the enemies from "Bubble Bobble" are trapped inside; a different enemy for each different colored bubble. The following chart shows which enemies are trapped in which color bubble :
 
+
 Legend : Color of Bubble => "Bubble Bobble" Enemy Inside
+
 Blue => Zen-Chan
+
 Yellow => Pulpul
+
 Red => Invader
+
 Green => Drunk
+
 Purple => Monsta
+
 Orange => Banebou
+
 Black => Hidegonsu
+
 White => Mighta
 
 The game forbids the initials 'SEX' on the high score table. If you try, it gets changed to 'AAA'.
