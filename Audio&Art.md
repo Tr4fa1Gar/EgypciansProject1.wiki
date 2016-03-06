@@ -47,7 +47,7 @@ We are going to explain which soundtrack you are going to hear in every level an
 
 ### Home Screen
 
-(Photo)
+![](https://i.gyazo.com/ed3d594868c53c14774ba2b7c2f3c38d.png)
 
 <p align="justify">The home screen will remind in silence until we introduce the first credit, is in this moment when we can hear the first sound that represents a// coin falling into a machine.//
 
@@ -61,7 +61,7 @@ Before every level, when our main character meets a new enemy, the "New Enemy" s
 <p align="justify">The game has 5 soundtracks that will be repeated after we finish the five first rounds. The list with the soundtracks is the following: 
 
 1st level: "Monsta theme"
-(Photo)
+![](https://i.gyazo.com/056765bbaba6eb9b0ef05997670f3845.png)
 
 2nd level: "Packy's theme" (original puzzle bobble theme)
 (Photo)
