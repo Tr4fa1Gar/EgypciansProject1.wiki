@@ -118,3 +118,5 @@ Before every level, when our main character meets a new enemy, the "New Enemy" s
 The bubbles have also their effects. One for when they are thrown and another for the impact.
 
 Combos have also effects, if we are in a combo sequence the effect will be different each time.
+
+"GO" FX (at the beggining of each game)
