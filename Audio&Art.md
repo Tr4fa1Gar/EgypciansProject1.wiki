@@ -119,4 +119,6 @@ The bubbles have also their effects. One for when they are thrown and another fo
 
 Combos have also effects, if we are in a combo sequence the effect will be different each time.
 
-"GO" FX (at the beggining of each game)
+"READY" FX (at the beggining of each game).
+
+"GO" FX (at the beggining and at the end of each game ).
