@@ -6,7 +6,7 @@
 
 <p align="justify">Bubbles will fire automatically if the player remains idle. After clearing the arena, the next round begins with a new pattern of bubbles to clear.
 
-<p align="center">![](http://s.emuparadise.org/MAME/snap/pbobbl2n.png)
+<p align="center">![](http://www.arcade-museum.com/images/118/1181242154162.png)
 
 
 
@@ -24,4 +24,4 @@ A work done by:
 
 _Eric Abad (Cireks) responsible of QA, Guillem Arman (GuillemArman) responsible of art, Pau Bordes(Paui8) responsible of Management & Guillem Domínguez(GuillemD) responsible of code_
 
-# Check our WebSite at http://paui8.github.io/EgypciansProject1/
+## Check our WebSite at http://paui8.github.io/EgypciansProject1/
